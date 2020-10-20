@@ -1,9 +1,9 @@
 - [ ] Introduction
 
-- [] DataFetcher / Factory
+- [ ] DataFetcher / Factory
 
-- [] DataPoster / Factory
+- [ ] DataPoster / Factory
 
-- [] ResultTransformer
+- [ ] ResultTransformer
 
-- [] ServiceErrorTransformer
+- [ ] ServiceErrorTransformer
